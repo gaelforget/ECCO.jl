@@ -1,5 +1,5 @@
 using ECCO
-using Zygote, OrdinaryDiffEq, Enzyme, Mooncake
+using Zygote, OrdinaryDiffEq, Enzyme
 using ECCO.DifferentiationInterface
 using Test
 
@@ -38,7 +38,7 @@ using Test
     ad=ECCO.DifferentiationInterface_example.ex1()
     @test isapprox(ad.adx[2],458.8925283180731)
 
-    backend = AutoMooncake(; config=nothing)
+    backend = AutoEnzyme()
     ad=ECCO.DifferentiationInterface_example.ex1(backend)
     @test isapprox(ad.adx[2],458.8925283180731)
 

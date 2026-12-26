@@ -42,10 +42,10 @@ end
     calc_adjoint(f = y->y[1], backend=AutoForwardDiff(), x=[0.0])
 
 ```
-using ECCO, Mooncake
+using ECCO, Enzyme
 using ECCO.DifferentiationInterface
 
-backend = AutoMooncake(; config=nothing)
+backend = AutoEnzyme()
 f(x)=ECCO.AirSeaFluxes.bulkformulae(x[1],x[2],x[3],x[4]).hl
 x=[300.,0.001,1.,10.]
 
