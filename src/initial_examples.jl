@@ -216,11 +216,11 @@ import AirSeaFluxes: bulkformulae
     ex1(backend=AutoForwardDiff())
 
 ```
-using ECCO, Mooncake
+using ECCO, Enzyme
 using ECCO.DifferentiationInterface_example.DifferentiationInterface
 
-backend = AutoMooncake(; config=nothing)
-(x,adx)=ECCO.DifferentiationInterface_example.ex1(backend)
+backend = AutoEnzyme()
+ad=ECCO.DifferentiationInterface_example.ex1(backend)
 ```
 """
 function ex1(backend=AutoForwardDiff())

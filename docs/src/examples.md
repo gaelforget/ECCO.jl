@@ -4,12 +4,12 @@
 Using `DifferentiationInterface.jl`
 
 ```@example Generic
-using ECCO, Mooncake
+using ECCO, Enzyme
 using ECCO.DifferentiationInterface
 
 f(x)=ECCO.AirSeaFluxes.bulkformulae(x[1],x[2],x[3],x[4]).hl
 x=[300.,0.001,1.,10.]
-backend = AutoMooncake(; config=nothing)
+backend = AutoEnzyme()
 
 ad=ECCO.calc_adjoint(f,backend,x)
 ```
